@@ -23,7 +23,7 @@ public surfaces, plus matching CLI subcommands.
 Mechanical port of files we already know we want. Mostly copy-and-adapt.
 
 - [ ] `.github/workflows/` — go.yml, release.yml, dep-review, commit-lint,
-  labeler, stale, greetings, report-card.
+  labeler, stale, report-card.
 - [ ] `install.sh` adapted from kvlt's installer.
 - [ ] `AI_POLICY.md`, `CODE_OF_CONDUCT.md`.
 - [ ] `docs/development.md`, `docs/contributing.md`, `docs/recipes.md`.
